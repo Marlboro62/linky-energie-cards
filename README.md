@@ -29,6 +29,16 @@
 
 # Cartes Linky Énergie
 
+[![Release](https://img.shields.io/github/v/release/Marlboro62/linky-energie-cards)](https://github.com/Marlboro62/linky-energie-cards/releases)
+[![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
+[![Marketplace Default](https://img.shields.io/badge/Marketplace-Default-41BDF5.svg)](https://www.home-assistant.io/integrations/marketplace/)
+[![Licence](https://img.shields.io/github/license/Marlboro62/linky-energie-cards)](LICENSE)
+[![Home Assistant 2024.1+](https://img.shields.io/badge/Home%20Assistant-2024.1%2B-41BDF5.svg)](https://www.home-assistant.io/)
+
+[![CI](https://img.shields.io/github/actions/workflow/status/Marlboro62/linky-energie-cards/release.yml?branch=main&label=CI)](https://github.com/Marlboro62/linky-energie-cards/actions/workflows/release.yml)
+[![Activité des commits](https://img.shields.io/github/commit-activity/y/Marlboro62/linky-energie-cards)](https://github.com/Marlboro62/linky-energie-cards/commits/main)
+[![Forum HACF](https://img.shields.io/badge/forum-HACF-green.svg)](https://forum.hacf.fr/t/84944)
+
 <img src="images/icon.png" alt="Icône Cartes Linky Énergie" width="128" align="right">
 
 [![HACS Default](https://img.shields.io/badge/HACS-Default-41BDF5.svg)](https://hacs.xyz/)
