@@ -268,7 +268,7 @@ Couleurs : vert foncé, électricité décarbonée ; vert, pas d'alerte ; orange
 | `show_tempo` | Croiser avec la couleur Tempo de demain | `true` |
 | `tempo` | Couleur Tempo de demain | trouvée seule |
 
-Les capteurs EcoWatt sont créés par l'add-on ou le client MyElectricalData (page Exporter, carte Home Assistant). RTE publie la prévision du lendemain en fin de journée et celle du surlendemain plus tard : en attendant, la ligne du jour l'indique.
+Les capteurs EcoWatt sont créés par le client MyElectricalData (page Exporter, carte Home Assistant). RTE publie la prévision du lendemain en fin de journée et celle du surlendemain plus tard : en attendant, la ligne du jour l'indique.
 
 ### Contrôle du cycle — `custom:linky-cycle-card`
 
