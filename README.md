@@ -207,7 +207,7 @@ price_base: 0.1940
 | `prefix` | Préfixe des capteurs d'énergie | `sensor.tempo_` |
 | `suffix_day` / `suffix_month` / `suffix_cycle` | Suffixes par période | `_energie_aujourdhui` / `_energie_ce_mois` / `_energie_cette_annee` |
 | `price_prefix` | Préfixe des prix par poste | `sensor.tempo_prix_` |
-| `source_prefix` | Prix de MyElectricalData, utilisés quand les prix ci-dessus n'existent pas | `sensor.myelectricaldata_tempo_price_` |
+| `source_prefix` | Prix de MyElectricalData ou de l'app Linky TIC, utilisés quand les prix ci-dessus n'existent pas. Si ce préfixe ne donne rien, la carte essaie `sensor.myelectricaldata_tempo_price_` puis `sensor.linky_tic_prix_` (`…bleu_hc`) | `sensor.myelectricaldata_tempo_price_` |
 | `tarif` | Poste en cours (mis en évidence) | `sensor.lixee_current_price` |
 
 Le coût affiché est l'énergie du poste multipliée par son **prix actuel**, hors abonnement.
@@ -217,7 +217,7 @@ Le coût affiché est l'énergie du poste multipliée par son **prix actuel**, h
 | Option | Rôle | Défaut |
 | --- | --- | --- |
 | `price_prefix` | Prix utilisés par vos calculs (`<couleur>_<hc\|hp>`) | `sensor.tempo_prix_` |
-| `source_prefix` | Prix publiés par MyElectricalData (`<blue\|white\|red>_<hc\|hp>`) | `sensor.myelectricaldata_tempo_price_` |
+| `source_prefix` | Prix publiés par MyElectricalData (`<blue\|white\|red>_<hc\|hp>`) ou par l'app Linky TIC (`<bleu\|blanc\|rouge>_<hc\|hp>`), trouvés seuls si ce préfixe ne donne rien. La pastille de chaque prix indique la source | `sensor.myelectricaldata_tempo_price_` |
 | `fallback_prefix` | Prix de secours | `input_number.tempo_tarif_` |
 | `current` | Prix du kWh en cours | `sensor.tempo_tarif_ttc_actuel` |
 | `tarif` | Poste en cours | `sensor.lixee_current_price` |
