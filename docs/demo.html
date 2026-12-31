@@ -163,7 +163,18 @@
       constructor() { super(); this.attachShadow({ mode: "open" }).innerHTML = "<style>:host{display:block}</style><slot></slot>"; }
     });
   }
-  if (!customElements.get("ha-icon")) customElements.define("ha-icon", class extends HTMLElement {});
+  if (!customElements.get("ha-icon")) customElements.define("ha-icon", class extends HTMLElement {
+    static get observedAttributes() { return ["icon"]; }
+    connectedCallback() { this._draw(); }
+    attributeChangedCallback() { this._draw(); }
+    _draw() { // icônes Material Design, fournies par Home Assistant en temps normal
+      const name = (this.getAttribute("icon") || "").replace(/^mdi:/, "");
+      if (!name) return;
+      const url = `https://cdn.jsdelivr.net/npm/@mdi/svg@7.4.47/svg/${name}.svg`;
+      this.style.cssText += `;display:inline-block;width:var(--mdc-icon-size,24px);height:var(--mdc-icon-size,24px);flex:none;` +
+        `background:currentColor;-webkit-mask:url(${url}) center/contain no-repeat;mask:url(${url}) center/contain no-repeat;`;
+    }
+  });
 
   const TYPES = {
     puissance: "linky-puissance-card", facture: "linky-facture-card", postes: "linky-tempo-postes-card",
